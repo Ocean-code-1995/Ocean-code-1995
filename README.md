@@ -1,5 +1,3 @@
-<!-- Profile README for Ocean-code-1995 -->
-
 <p align="center">
   <img src="https://img.shields.io/badge/AI%20Safety-critical?style=flat-square&color=red" />
   <img src="https://img.shields.io/badge/Agents-blueviolet?style=flat-square" />
