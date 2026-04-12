@@ -24,7 +24,10 @@
 
 - 🔬 **Data Scientist** with a passion for building scalable, reliable AI solutions that move from idea to impact.
 - 🎓 **B.Sc. in Data Science** — University of Potsdam (Grade: 1.5)
-- 📄 **Published researcher** — papers on ensemble methods (ICMLC) and LLM-as-a-Judge evaluation frameworks (submitted to TMLR).
+- 📄 **Published researcher**
+   - [Direct vs. Cross-Validated Stacking in Ensemble Learning: Evaluating the Trade-Off between Inference Time and Generalizability on Fashion-MNIST](https://dl.acm.org/doi/abs/10.1145/3651671.3651764)
+   - LLM-as-a-Judge evaluation frameworks (submitted to TMLR).
+   - [Google scholar profile](https://scholar.google.com/citations?hl=en&user=FjBQDGUAAAAJ)
 - 🌍 **Languages:** German (native) · English (C2)
 
 ---
@@ -37,7 +40,7 @@
 | **Machine Learning** | Scikit-learn · XGBoost · LightGBM · TensorFlow · Keras |
 | **GenAI & Agents** | LLMs · LangChain · LangGraph · RAG Pipelines |
 | **Data Engineering** | SQL · dbt · Dagster · Hadoop · Spark |
-| **Visualization** | Tableau · Streamlit · Plotly · Bokeh |
+| **Visualization** | Tableau · Plotly · Bokeh |
 | **DevOps & Cloud** | Docker · GCP · GitHub · Infrastructure as Code |
 | **Programming** | Python · R · SQL |
 
@@ -51,21 +54,18 @@
 
 ---
 
-### 🔭 Currently Exploring
+### 🔭 Currently Exploring & Learning
 
 - AI Safety
-- Agents
 - Agentic RL
 - Evals
 - MLOps
-- Data Engineering
 
 ---
 
 ### 🌟 Featured Project
 
-- [**LLM as a Judge**](https://github.com/Ocean-code-1995/llm-as-a-judge)  
-  <sub>Exploring the boundaries of Large Language Models as autonomous evaluators — ethics, reliability, and beyond.</sub>
+...
 
 ---
 
