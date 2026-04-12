@@ -2,10 +2,12 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/AI%20Safety-critical?style=flat-square&color=red" />
+  <img src="https://img.shields.io/badge/Agents-blueviolet?style=flat-square" />
   <img src="https://img.shields.io/badge/Agentic%20RL-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/Agentic%20Planning-blueviolet?style=flat-square" />
-  <img src="https://img.shields.io/badge/Agentic%20Evals-teal?style=flat-square" />
-  <img src="https://img.shields.io/badge/Production%20Systems-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/Evals-teal?style=flat-square" />
+  <img src="https://img.shields.io/badge/MLOps-green?style=flat-square" />
+  <img src="https://img.shields.io/badge/Data%20Engineering-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/Occam's%20Razor-grey?style=flat-square" />
 </p>
 
 <h1 align="center">Hey there, I'm Sebastian 👋</h1>
@@ -52,10 +54,11 @@
 ### 🔭 Currently Exploring
 
 - AI Safety
+- Agents
 - Agentic RL
-- Agentic Planning & Design Patterns
-- Agentic Evals
-- Production Systems
+- Evals
+- MLOps
+- Data Engineering
 
 ---
 
