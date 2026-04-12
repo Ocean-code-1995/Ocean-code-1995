@@ -1,5 +1,13 @@
 <!-- Profile README for Ocean-code-1995 -->
 
+<p align="center">
+  <img src="https://img.shields.io/badge/AI%20Safety-critical?style=flat-square&color=red" />
+  <img src="https://img.shields.io/badge/Agentic%20RL-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Agentic%20Planning-blueviolet?style=flat-square" />
+  <img src="https://img.shields.io/badge/Agentic%20Evals-teal?style=flat-square" />
+  <img src="https://img.shields.io/badge/Production%20Systems-orange?style=flat-square" />
+</p>
+
 <h1 align="center">Hey there, I'm Sebastian 👋</h1>
 <h3 align="center">Data Scientist</h3>
 
