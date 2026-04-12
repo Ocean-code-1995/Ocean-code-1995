@@ -41,6 +41,16 @@
 
 ---
 
+### 🔭 Currently Exploring
+
+- AI Safety
+- Agentic RL
+- Agentic Planning & Design Patterns
+- Agentic Evals
+- Production Systems
+
+---
+
 ### 🌟 Featured Project
 
 - [**LLM as a Judge**](https://github.com/Ocean-code-1995/llm-as-a-judge)  
