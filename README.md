@@ -1,9 +1,14 @@
 <h1 align="center">Sebastian Wefers</h1>
 <p align="center">
-  <img src="assets/sebastian-wefers.png" width="210" alt="Portrait of Sebastian Wefers">
+  <img src="assets/sebastian-wefers.png" width="301" alt="Portrait of Sebastian Wefers">
 </p>
 <p align="center">
-  <strong>Engineer</strong><br>
+  <strong>B.Sc. in Data Science</strong> · XU Exponential University of Applied Sciences, Potsdam · 2025<br>
+  <strong>M.Sc. in Artificial Intelligence and Machine Learning</strong> · TU Darmstadt · In progress, part-time
+</p>
+<p align="center"><strong>Engineer</strong></p>
+
+<p align="center">
   <img alt="Data Scientist" src="https://img.shields.io/badge/Data%20Scientist-2563A0?style=flat-square">
   <img alt="Forward-Deployed Engineer" src="https://img.shields.io/badge/Forward--Deployed%20Engineer-A44617?style=flat-square">
   <img alt="AI Engineer" src="https://img.shields.io/badge/AI%20Engineer-70439B?style=flat-square">
@@ -12,7 +17,7 @@
   <img alt="Software Engineer" src="https://img.shields.io/badge/Software%20Engineer-435674?style=flat-square">
   <img alt="Deployment Strategist" src="https://img.shields.io/badge/Deployment%20Strategist-856310?style=flat-square">
 </p>
-<p align="center">Product engineering with measurable impact.</p>
+<p align="center"><strong><em>Product engineering with measurable impact.</em></strong></p>
 
 > **About me**
 >
@@ -20,12 +25,21 @@
 >
 > I try to apply Occam’s razor to engineering. I start with the simplest approach that could solve the problem, then test it on real work. That’s also what draws me to applied research. If a team is going to rely on an AI system, I want to know what evidence would justify that trust.
 
+**Contents**
+
+- [Featured research](#when-is-an-llm-as-a-judge-good-enough)
+- [Publications](#research--publications)
+- [Repositories](#selected-repositories)
+- [Experience](#experience-highlights)
+- [Hackathons](#hackathons--prototypes)
+- [Contact](#-connect-with-me)
+
 ## When is an LLM-as-a-judge good enough?
 
 Your customer-support agent gives a fluent, convincing answer. But did it actually solve the customer’s problem?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Ocean-code-1995/llm-judge-good-enough/main/benchmarks/politifact/figures/gifs/monte_carlo_s3.gif" alt="Monte Carlo simulation on PolitiFact comparing an LLM judge with random judges" width="640"><br>
+  <img src="https://raw.githubusercontent.com/Ocean-code-1995/llm-judge-good-enough/main/benchmarks/politifact/figures/gifs/monte_carlo_s3.gif" alt="Monte Carlo simulation on PolitiFact comparing an LLM judge with random judges" width="800"><br>
   <em>The green × marks the LLM judge. Each orange dot represents a simulated random judge.</em>
 </p>
 
@@ -77,9 +91,10 @@ Use deterministic checks wherever possible. Where judgment is needed, evaluate b
 
 ## Experience Highlights
 
-### Freelance — Darmstadt, Germany · Remote
+*Select a role to see the work and its impact.*
 
-Forward-Deployed Engineer / AI Consultant · Sep 2026–Present
+<details>
+<summary><strong>Freelance — Darmstadt, Germany · Remote</strong><br>Forward-Deployed Engineer / AI Consultant · Sep 2026–Present</summary>
 
 Helping companies turn AI ideas and prototypes into production-ready systems. Latest completed client engagement: Zilluminate — AI-powered recruiting application.
 
@@ -87,25 +102,28 @@ Helping companies turn AI ideas and prototypes into production-ready systems. La
 - **Bespoke solution:** Supported a web-based CV analysis app combining structured and section-level semantic extraction, natural-language search, top-10 matching, and multidimensional drill-down. Deployed cloud infrastructure as code with Terraform, established CI/CD pipelines, and managed LLM access through Microsoft Azure.
 - **Operational impact:** Delivered a cloud-deployed recruiting application with repeatable infrastructure and release workflows, supporting semantic candidate discovery and comparison; advised on data privacy, technical direction, and EU AI Act requirements.
 
-### TimeLine Business Solutions Group — Solingen, Germany · Hybrid
+</details>
 
-Data Scientist / AI Engineer · Aug 2025–Aug 2026
+<details>
+<summary><strong>TimeLine Business Solutions Group — Solingen, Germany · Hybrid</strong><br>Data Scientist / AI Engineer · Aug 2025–Aug 2026</summary>
 
 - **Customer pain:** Users faced a complex ERP system with extensive controls and configuration options, requiring time-consuming manual searches and interface navigation before they could complete tasks.
 - **Bespoke solution:** Built an integrated AI copilot combining RAG over software documentation with an MCP server that translated natural-language requests into ERP actions. Added business-data retrieval, analysis, visualization, and reporting, supported by monitored on-premises LLM serving.
 - **Operational impact:** Reduced time from user request to completed action by approximately 90% on evaluated ERP workflows, combining documentation lookup and multi-step execution in a conversational interface.
 
-### Decesoft — Wiesbaden, Germany
+</details>
 
-Data Scientist / AI Engineer · May 2025–Jul 2025
+<details>
+<summary><strong>Decesoft — Wiesbaden, Germany</strong><br>Data Scientist / AI Engineer · May 2025–Jul 2025</summary>
 
 - **Customer pain:** Less-technical process-analytics users needed to retrieve SAP data, analyze uploaded files, and generate reports without depending on engineers or analysts.
 - **Bespoke solution:** Built a chat-based analytics agent with data ingestion, inline visualizations, downloadable reports, and orchestration for conversation state, context compression, streaming, and safe concurrency. Provisioned GCP development and production environments with Terraform.
 - **Operational impact:** Enabled self-service analysis and reporting with a reusable foundation for customer-specific workflows. CI/CD pipelines ran agent evaluations as regression gates on every code or prompt change, requiring all checks to pass before deployment; multi-turn tests targeted context rot and long-context failure modes.
 
-### SAP SE — St. Leon-Rot, Germany
+</details>
 
-Data Engineering & AI Research · Oct 2023–Apr 2025
+<details>
+<summary><strong>SAP SE — St. Leon-Rot, Germany</strong><br>Data Engineering &amp; AI Research · Oct 2023–Apr 2025</summary>
 
 AI Innovation Platform / CXS AI & Data Lake
 
@@ -113,33 +131,52 @@ AI Innovation Platform / CXS AI & Data Lake
 - **Bespoke solution:** Built Python ingestion pipelines and reporting workflows; managed OpenAI deployments and endpoints through Microsoft Azure to support enterprise data privacy. Developed an LLM-as-a-Judge framework using cross-model agreement.
 - **Operational impact:** Built an automated tool for evaluating RAG and agentic applications at scale with reduced human review and statistically validated reliability. Its production success motivated us to share the methodology in our co-authored paper, “When is an LLM-as-a-Judge Good Enough?”, published at EurAI.
 
+</details>
+
 ## Hackathons & Prototypes
 
-### Berliner Volksbank - Candidate Screening Workflow Prototype
+*Select a project to see the details.*
+
+<details>
+<summary><strong>Berliner Volksbank - Candidate Screening Workflow Prototype</strong></summary>
 
 - **Business problem:** Worked directly with Berliner Volksbank in a one-day hackathon to map the full hiring workflow, identify pain points around CV review and screening calls, and determine where automation would add real value rather than applying AI indiscriminately.
 - **Technical approach:** Built an n8n workflow with an ElevenLabs voice agent and OpenAI GPT-4.1, using Google Drive for document intake, Notion for recruiter-facing candidate records, and Google Sheets for structured interview scoring and handoff.
 - **Outcome:** Delivered a working demo that validated the workflow, showed a practical path to reducing manual screening effort, and preserved human decision-making to align with EU AI Act expectations; Berliner Volksbank, our team, and the hosting professor were especially impressed by how natural the ElevenLabs voice-agent experience felt.
 
-### Launchmetrics Beautyhacks - TikTok Marketing Metric Prediction
+</details>
+
+<details>
+<summary><strong>Launchmetrics Beautyhacks - TikTok Marketing Metric Prediction</strong></summary>
 
 - **Business problem:** In a weekend challenge with Launchmetrics, used early EDA and direct company feedback to align on how beauty brands could identify high-performing TikTok content, evaluate post performance, predict campaign outcomes, and choose the right influencers for stronger content strategy.
 - **Technical approach:** Built regression and clustering analyses on large-scale TikTok post data, iterating through daily meetings with the company to refine the direction and model Media Impact Value alongside beauty-related hashtag, content, and creator patterns.
 - **Outcome:** Delivered a business-facing presentation that translated the analysis into practical guidance for content strategy, influencer selection, and performance prediction.
 
-### EDEKA Nord - New Store Location Performance Prediction
+</details>
+
+<details>
+<summary><strong>EDEKA Nord - New Store Location Performance Prediction</strong></summary>
 
 - **Business problem:** In a one-week full-time onsite sprint at EDEKA Nord headquarters, worked with the EDEKA Nord data science team and iterated with business stakeholders to assess whether the expected space productivity of a new store location could be predicted from available market, competitor, and socio-economic data.
 - **Technical approach:** Contributed the exploration workstream in a one-week team sprint that combined correlation analysis, cluster-based segmentation, and model comparison, including tree-based and neural-network approaches, across variables such as competition area, population density, and purchasing power.
 - **Outcome:** Converged to a final recommendation presented at EDEKA headquarters, showing that the strongest available inputs explained about 40% of variance in store performance and highlighting the data-readiness gaps for a stronger site-selection model.
 
-### MCP 1st Birthday Hackathon — Recruitment Agent
+</details>
+
+<details>
+<summary><strong>MCP 1st Birthday Hackathon — Recruitment Agent</strong></summary>
 
 Submitted a recruiting workflow demo to the enterprise track. It connects CV intake, voice screening, and a supervisor interface through a shared candidate record. [Explore the code and architecture](https://github.com/Ocean-code-1995/recruitment-agent)
 
-### Crystal — Workforce Recruitment Hackathon
+</details>
+
+<details>
+<summary><strong>Crystal — Workforce Recruitment Hackathon</strong></summary>
 
 Placed second out of 80 participants and received a job interview.
+
+</details>
 
 ---
 
