@@ -191,7 +191,7 @@ Placed second out of 80 participants and received a job interview.
 
 ### ⛵ Fun Fact
 
-When I'm not wrangling data or deploying agents, you'll find me out on the water —  
+When I'm not wrangling data or deploying agents, you'll find me out on the water sending it –<br>
 **the faster and wetter the better!**
 
 <p align="center">
