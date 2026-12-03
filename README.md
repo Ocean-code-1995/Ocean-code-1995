@@ -78,16 +78,79 @@ Use deterministic checks wherever possible. Where judgment is needed, evaluate b
 
 ## Selected repositories
 
-| Repository | What you’ll find |
-| --- | --- |
-| [When is an LLM-as-a-judge good enough?](https://github.com/Ocean-code-1995/llm-judge-good-enough) | Tests how often a model judge disagrees with people, using disagreement among human reviewers as the benchmark. Includes Monte Carlo simulations and stability checks. |
-| [MCP Cookbook](https://github.com/Ocean-code-1995/mcp-cookbook) | Hands-on labs for the Model Context Protocol. Run a server over stdio or HTTP, try scoped access tokens, and connect an agent to its tools. |
-| [Recruitment Agent](https://github.com/Ocean-code-1995/recruitment-agent) | An MCP hackathon demo that connects CV intake, voice screening, and a recruiter’s chat interface through a shared candidate record. |
-| [GAIA benchmark agent](https://github.com/Ocean-code-1995/huggingface-agent-course-gaia-competition) | My final Hugging Face Agents Course project uses retrieval and tool calls to answer multi-step questions from a subset of the GAIA benchmark. |
-| [Kolmogorov–Arnold Fourier embeddings](https://github.com/Ocean-code-1995/Kolmogorov-Arnold-Fourier-Embeddings) | Compares three ways to encode coral reef images for a vision transformer and uses attention maps to inspect which regions the model focuses on. |
-| [myPersonality consumption modeling](https://github.com/Ocean-code-1995/myPersonality-Consumption-Modeling) | Research notebooks compare models of substance use from online writing patterns and use SHAP to examine which linguistic features influence predictions. |
-| [MLOps Zoomcamp](https://github.com/Ocean-code-1995/MLOps-Zoomcamp) | Weekly coursework on operating machine learning systems, including workflow orchestration with Mage and model monitoring. |
-| [Data Engineering Zoomcamp 2024](https://github.com/Ocean-code-1995/DataEngineering_Zoomcamp_2024) | Data engineering coursework with Mage pipeline exercises and a workshop on ingesting data from APIs. |
+*Select a repository to read its description and open it on GitHub.*
+
+<details>
+<summary><strong>When is an LLM-as-a-judge good enough?</strong></summary>
+
+Tests how often a model judge disagrees with people, using disagreement among human reviewers as the benchmark. Includes Monte Carlo simulations and stability checks.
+
+[View repository on GitHub](https://github.com/Ocean-code-1995/llm-judge-good-enough)
+
+</details>
+
+<details>
+<summary><strong>MCP Cookbook</strong></summary>
+
+Hands-on labs for the Model Context Protocol. Run a server over stdio or HTTP, try scoped access tokens, and connect an agent to its tools.
+
+[View repository on GitHub](https://github.com/Ocean-code-1995/mcp-cookbook)
+
+</details>
+
+<details>
+<summary><strong>Recruitment Agent</strong></summary>
+
+An MCP hackathon demo that connects CV intake, voice screening, and a recruiter’s chat interface through a shared candidate record.
+
+[View repository on GitHub](https://github.com/Ocean-code-1995/recruitment-agent)
+
+</details>
+
+<details>
+<summary><strong>GAIA benchmark agent</strong></summary>
+
+My final Hugging Face Agents Course project uses retrieval and tool calls to answer multi-step questions from a subset of the GAIA benchmark.
+
+[View repository on GitHub](https://github.com/Ocean-code-1995/huggingface-agent-course-gaia-competition)
+
+</details>
+
+<details>
+<summary><strong>Kolmogorov–Arnold Fourier embeddings</strong></summary>
+
+Compares three ways to encode coral reef images for a vision transformer and uses attention maps to inspect which regions the model focuses on.
+
+[View repository on GitHub](https://github.com/Ocean-code-1995/Kolmogorov-Arnold-Fourier-Embeddings)
+
+</details>
+
+<details>
+<summary><strong>myPersonality consumption modeling</strong></summary>
+
+Research notebooks compare models of substance use from online writing patterns and use SHAP to examine which linguistic features influence predictions.
+
+[View repository on GitHub](https://github.com/Ocean-code-1995/myPersonality-Consumption-Modeling)
+
+</details>
+
+<details>
+<summary><strong>MLOps Zoomcamp</strong></summary>
+
+Weekly coursework on operating machine learning systems, including workflow orchestration with Mage and model monitoring.
+
+[View repository on GitHub](https://github.com/Ocean-code-1995/MLOps-Zoomcamp)
+
+</details>
+
+<details>
+<summary><strong>Data Engineering Zoomcamp 2024</strong></summary>
+
+Data engineering coursework with Mage pipeline exercises and a workshop on ingesting data from APIs.
+
+[View repository on GitHub](https://github.com/Ocean-code-1995/DataEngineering_Zoomcamp_2024)
+
+</details>
 
 ## Experience Highlights
 
