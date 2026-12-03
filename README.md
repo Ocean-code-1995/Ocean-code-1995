@@ -194,6 +194,10 @@ Placed second out of 80 participants and received a job interview.
 When I'm not wrangling data or deploying agents, you'll find me out on the water —  
 **the faster and wetter the better!**
 
+<p align="center">
+  <img src="assets/hobie17-solo-onehull.JPG" width="640" alt="Solo sailing a Hobie 17 on one hull">
+</p>
+
 ---
 
 ### 📫 Connect with Me
