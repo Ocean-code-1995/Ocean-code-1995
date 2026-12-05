@@ -46,7 +46,7 @@ Your customer-support agent gives a fluent, convincing answer. But did it actual
 [Read the paper](https://doi.org/10.1177/30504554261495282) · [Explore the code and examples](https://github.com/Ocean-code-1995/llm-judge-good-enough)
 
 <details>
-<summary>How we tested whether an LLM judge was good enough</summary>
+<summary>Introduction</summary>
 
 Your customer-support agent gives a fluent, convincing answer. But did it actually solve the customer’s problem?
 
