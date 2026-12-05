@@ -36,19 +36,14 @@
 
 ## When is an LLM-as-a-judge good enough?
 
+[Read the paper](https://doi.org/10.1177/30504554261495282) · [Explore the code and examples](https://github.com/Ocean-code-1995/llm-judge-good-enough)
+
 Your customer-support agent gives a fluent, convincing answer. But did it actually solve the customer’s problem?
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Ocean-code-1995/llm-judge-good-enough/main/benchmarks/politifact/figures/gifs/monte_carlo_s3.gif" alt="Monte Carlo simulation on PolitiFact comparing an LLM judge with random judges" width="800"><br>
-  <em>The green × marks the LLM judge. Each orange dot represents a simulated random judge.</em>
+  <em>Monte Carlo simulation on PolitiFact. The first two panels show the p-values and disagreement gaps for simulated random judges. The third pairs those measurements for each random judge (orange dot) and the LLM (green ×).</em>
 </p>
-
-[Read the paper](https://doi.org/10.1177/30504554261495282) · [Explore the code and examples](https://github.com/Ocean-code-1995/llm-judge-good-enough)
-
-<details>
-<summary>Introduction</summary>
-
-Your customer-support agent gives a fluent, convincing answer. But did it actually solve the customer’s problem?
 
 In production, reviewing every conversation manually becomes impractical, making reliable automated evaluation at scale essential. Deterministic rules can check whether the LLM’s response includes a required product number or follows a specified format. Assessing whether it actually addresses the customer’s needs is harder: several answers may be valid, and even human experts disagree.
 
@@ -63,12 +58,6 @@ We preserve individual human ratings, for example from three domain experts, and
 To address this, power and stability checks test whether random scoring is reliably rejected and the LLM’s result survives resampling. One test alone cannot establish human-level judgment.
 
 Use deterministic checks wherever possible. Where judgment is needed, evaluate both the judge and the evidence supporting it.
-
-📄 Read the paper: [**https://lnkd.in/e_qt6ZpY**](https://lnkd.in/e_qt6ZpY)
-
-💻 Code and examples: [**https://lnkd.in/eTqy3_-C**](https://lnkd.in/eTqy3_-C)
-
-</details>
 
 ## Research & publications
 
