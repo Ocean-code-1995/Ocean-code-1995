@@ -21,9 +21,11 @@
 
 > **About me**
 >
-> “Can you show me how you do this today?” That’s where I like to start. I’m a forward-deployed engineer who works alongside the people using the software. Sometimes we build a data pipeline so a team can trust its numbers. Sometimes we build a copilot that lets someone ask a question by voice and act on the answer.
+> I’m a forward-deployed engineer working across AI and software engineering, data engineering, data science, applied research, and deployment strategy. I build products with measurable impact in mind. From day one, I collect and analyze data on how a system performs and use statistical methods to measure what changes for its users.
 >
-> I try to apply Occam’s razor to engineering. I start with the simplest approach that could solve the problem, then test it on real work. That’s also what draws me to applied research. If a team is going to rely on an AI system, I want to know what evidence would justify that trust.
+> For me, applied research and production meet when a question from a live system becomes a research problem, and the answer becomes a tool people can use. At SAP, we needed to evaluate AI assistants at scale. We built a tool to compare an LLM judge’s ratings with those of human experts and published the method. I’ve also deployed and served language models with vLLM. Occam’s razor guides my engineering decisions: I start simple and add complexity when the evidence justifies it.
+>
+> I believe voice is the next interface to technology. ElevenLabs inspires me by pairing voice technology with intuitive design so people can turn a spoken request into action.
 
 **Contents**
 
