@@ -21,7 +21,7 @@
 
 > **About me**
 >
-> I’m a forward-deployed engineer working across AI engineering, software engineering, data engineering, data science, applied research, and deployment strategy. I build products with measurable impact in mind. From day one, I collect and analyze data on how a system performs and use statistical methods to measure what changes for its users.
+> I’m a forward-deployed engineer combining AI engineering, software engineering, data engineering, data science, applied research, and deployment strategy. I build products with measurable impact in mind. From day one, I collect and analyze data on how a system performs and use statistical methods to measure what changes for its users.
 >
 > For me, applied research and production meet when a question from a live system becomes a research problem, and the answer becomes a tool people can use. At SAP, we needed to evaluate AI assistants at scale. We built a tool to compare an LLM judge’s ratings with those of human experts and published the method. I’ve also deployed and served language models with vLLM. Occam’s razor guides my engineering decisions: I start simple and add complexity when the evidence justifies it.
 >
