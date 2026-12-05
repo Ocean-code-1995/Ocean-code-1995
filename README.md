@@ -41,8 +41,7 @@
 Your customer-support agent gives a fluent, convincing answer. But did it actually solve the customer’s problem?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Ocean-code-1995/llm-judge-good-enough/main/benchmarks/politifact/figures/gifs/monte_carlo_s3.gif" alt="Monte Carlo simulation on PolitiFact comparing an LLM judge with random judges" width="800"><br>
-  <em>Monte Carlo simulation on PolitiFact. The first two panels show the p-values and disagreement gaps for simulated random judges. The third pairs those measurements for each random judge (orange dot) and the LLM (green ×).</em>
+  <img src="https://raw.githubusercontent.com/Ocean-code-1995/llm-judge-good-enough/main/benchmarks/politifact/figures/gifs/monte_carlo_s3.gif" alt="Monte Carlo simulation on PolitiFact comparing an LLM judge with random judges" width="800">
 </p>
 
 In production, reviewing every conversation manually becomes impractical, making reliable automated evaluation at scale essential. Deterministic rules can check whether the LLM’s response includes a required product number or follows a specified format. Assessing whether it actually addresses the customer’s needs is harder: several answers may be valid, and even human experts disagree.
