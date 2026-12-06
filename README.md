@@ -35,6 +35,7 @@
 - [Other publications](#other-publications)
 - [Selected repositories](#selected-repositories)
 - [Tech stack](#tech-stack)
+- [How I work](#how-i-work)
 - [Experience highlights](#experience-highlights)
 - [Hackathons & prototypes](#hackathons--prototypes)
 - [Currently exploring](#currently-exploring)
@@ -155,11 +156,32 @@ Data engineering coursework with Mage pipeline exercises and a workshop on inges
 
 ![Voice interfaces — ElevenLabs](https://img.shields.io/static/v1?label=Voice%20interfaces&message=ElevenLabs&color=69577A&style=flat-square)
 
-![Agents & integrations — LangGraph · RAG · MCP servers · APIs · n8n](https://img.shields.io/static/v1?label=Agents%20%26%20integrations&message=LangGraph%20%C2%B7%20RAG%20%C2%B7%20MCP%20servers%20%C2%B7%20APIs%20%C2%B7%20n8n&color=425F7C&style=flat-square)
+![Agents & integrations — LangGraph · RAG · MCP servers · APIs](https://img.shields.io/static/v1?label=Agents%20%26%20integrations&message=LangGraph%20%C2%B7%20RAG%20%C2%B7%20MCP%20servers%20%C2%B7%20APIs&color=425F7C&style=flat-square)
+
+![Prototyping — n8n](https://img.shields.io/static/v1?label=Prototyping&message=n8n&color=80576A&style=flat-square)
 
 ![Model serving — vLLM](https://img.shields.io/static/v1?label=Model%20serving&message=vLLM&color=755F42&style=flat-square)
 
 ![Deployment & infrastructure — Docker · Terraform · GitHub CI/CD · Azure · Google Cloud](https://img.shields.io/static/v1?label=Deployment%20%26%20infrastructure&message=Docker%20%C2%B7%20Terraform%20%C2%B7%20GitHub%20CI%2FCD%20%C2%B7%20Azure%20%C2%B7%20Google%20Cloud&color=55616F&style=flat-square)
+
+## How I work
+
+<details>
+<summary><strong>Explore the six steps from discovery to production</strong></summary>
+
+🔍 **Discovery** — I sit alongside users, observe a real task, and ask where they lose time.
+
+🎯 **Define success** — Before we build, we agree on a KPI for this task, measure the baseline, and set a target. We estimate the potential return on investment and revisit it with production data.
+
+⚙️ **Prototyping** — We try a first version on the same task, compare it with the baseline, and refine it together.
+
+🔄 **Delivery & deployment strategy** — We choose a cloud or on-premises setup that fits your data and access requirements. I deploy the application and connect it to the tools your team already uses.
+
+🧪 **Continuous evaluation** — From day one, we turn real customer scenarios into tests and rerun them with every change. In production, we monitor agent runs and trace failures to see which step went wrong.
+
+⚡ **Model optimization** — Where useful, we fine-tune a smaller model on a larger model’s best responses to customer scenarios. We test it on unseen cases to see whether it meets your quality target at lower cost and with faster responses.
+
+</details>
 
 ## Experience highlights
 
