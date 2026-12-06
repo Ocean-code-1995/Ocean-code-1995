@@ -259,4 +259,8 @@ When I'm not wrangling data or deploying agents, you'll find me out on the water
 
 ## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/sebastian-wefers-24484320a/)
+Have a project in mind or a problem you’re still figuring out? In a free 30-minute call, we’ll talk through what you’re trying to achieve, explore possible solutions, and see whether working together makes sense.
+
+**[Book a free 30-minute project call](https://calendly.com/sebastianwefersnz/introduction-call)**
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/sebastian-wefers-24484320a/)
