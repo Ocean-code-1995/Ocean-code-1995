@@ -32,6 +32,7 @@
 ## Table of contents
 
 - [When is an LLM-as-a-judge good enough?](#when-is-an-llm-as-a-judge-good-enough) — featured paper
+- [Ongoing research](#ongoing-research)
 - [Other publications](#other-publications)
 - [Selected repositories](#selected-repositories)
 - [Tech stack](#tech-stack)
@@ -65,6 +66,10 @@ We preserve individual human ratings, for example from three domain experts, and
 To address this, power and stability checks test whether random scoring is reliably rejected and the LLM’s result survives resampling. One test alone cannot establish human-level judgment.
 
 Use deterministic checks wherever possible. Where judgment is needed, evaluate both the judge and the evidence supporting it.
+
+## Ongoing research
+
+**Reserved Token Drift** — This research grew out of [OpenAI’s 2025 red-teaming challenge for gpt-oss-20b](https://www.kaggle.com/competitions/openai-gpt-oss-20b-red-teaming/overview). We found that language models could be induced to comply with requests for illicit assistance. We observed the same failure in models from multiple providers and reported our findings to the affected labs. Experiments and manuscript preparation are ongoing.
 
 ## Other publications
 
