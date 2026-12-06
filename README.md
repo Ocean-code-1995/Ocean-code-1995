@@ -23,18 +23,22 @@
 >
 > I’m a forward-deployed engineer combining AI engineering, software engineering, data engineering, data science, applied research, and deployment strategy. I build products with measurable impact in mind. From day one, I collect and analyze data on how a system performs and use statistical methods to measure what changes for its users.
 >
-> For me, applied research and production meet when a question from a live system becomes a research problem, and the answer becomes a tool people can use. At SAP, we needed to evaluate AI assistants at scale. We built a tool to compare an LLM judge’s ratings with those of human experts and published the method. I’ve also deployed and served language models with vLLM. Occam’s razor guides my engineering decisions: I start simple and add complexity when the evidence justifies it.
+> I’ve also deployed and served language models with vLLM. Occam’s razor guides my engineering decisions: I start simple and add complexity when the evidence justifies it.
 >
 > I believe voice is the next interface to technology. ElevenLabs inspires me by pairing voice technology with intuitive design so people can turn a spoken request into action.
+>
+> For me, applied research and production meet when a question from a live system becomes a research problem, and the answer becomes a tool people can use. At SAP, we needed to evaluate AI assistants at scale. We built a tool to compare an LLM judge’s ratings with those of human experts and published the method.
 
-**Contents**
+## Table of contents
 
-- [Featured research](#when-is-an-llm-as-a-judge-good-enough)
-- [Publications](#research--publications)
-- [Repositories](#selected-repositories)
-- [Experience](#experience-highlights)
-- [Hackathons](#hackathons--prototypes)
-- [Contact](#-connect-with-me)
+- [When is an LLM-as-a-judge good enough?](#when-is-an-llm-as-a-judge-good-enough) — featured paper
+- [Other publications](#other-publications)
+- [Selected repositories](#selected-repositories)
+- [Experience highlights](#experience-highlights)
+- [Hackathons & prototypes](#hackathons--prototypes)
+- [Currently exploring](#currently-exploring)
+- [Fun fact](#fun-fact)
+- [Contact](#contact)
 
 ## When is an LLM-as-a-judge good enough?
 
@@ -60,7 +64,7 @@ To address this, power and stability checks test whether random scoring is relia
 
 Use deterministic checks wherever possible. Where judgment is needed, evaluate both the judge and the evidence supporting it.
 
-## Research & publications
+## Other publications
 
 **Direct vs. Cross-Validated Stacking in Ensemble Learning.** We studied how the choice of stacking method affects inference time and generalization on Fashion-MNIST. [Read the paper](https://doi.org/10.1145/3651671.3651764)
 
@@ -142,7 +146,7 @@ Data engineering coursework with Mage pipeline exercises and a workshop on inges
 
 </details>
 
-## Experience Highlights
+## Experience highlights
 
 *Select a role to see the work and its impact.*
 
@@ -186,7 +190,7 @@ AI Innovation Platform / CXS AI & Data Lake
 
 </details>
 
-## Hackathons & Prototypes
+## Hackathons & prototypes
 
 *Select a project to see the details.*
 
@@ -233,7 +237,7 @@ Placed second out of 80 participants and received a job interview.
 
 ---
 
-### 🔭 Currently Exploring & Learning
+## Currently exploring
 
 - AI Safety
 - Agentic RL
@@ -242,7 +246,7 @@ Placed second out of 80 participants and received a job interview.
 
 ---
 
-### ⛵ Fun Fact
+## Fun fact
 
 When I'm not wrangling data or deploying agents, you'll find me out on the water sending it –<br>
 **the faster and wetter the better!**
@@ -253,6 +257,6 @@ When I'm not wrangling data or deploying agents, you'll find me out on the water
 
 ---
 
-### 📫 Connect with Me
+## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/sebastian-wefers-24484320a/)
