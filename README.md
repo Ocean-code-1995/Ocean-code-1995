@@ -149,14 +149,17 @@ Data engineering coursework with Mage pipeline exercises and a workshop on inges
 
 ## Tech stack
 
-| Group | Technologies |
-| --- | --- |
-| **Languages** | ![Python](https://img.shields.io/static/v1?label=&message=Python&color=365675&style=flat-square) ![SQL](https://img.shields.io/static/v1?label=&message=SQL&color=365675&style=flat-square) ![TypeScript](https://img.shields.io/static/v1?label=&message=TypeScript&color=365675&style=flat-square) |
-| **User interfaces** | ![React](https://img.shields.io/static/v1?label=&message=React&color=376765&style=flat-square) |
-| **Voice interfaces** | ![ElevenLabs](https://img.shields.io/static/v1?label=&message=ElevenLabs&color=69577A&style=flat-square) |
-| **Agents & integrations** | ![LangGraph](https://img.shields.io/static/v1?label=&message=LangGraph&color=425F7C&style=flat-square) ![RAG](https://img.shields.io/static/v1?label=&message=RAG&color=425F7C&style=flat-square) ![MCP servers](https://img.shields.io/static/v1?label=&message=MCP%20servers&color=425F7C&style=flat-square) ![APIs](https://img.shields.io/static/v1?label=&message=APIs&color=425F7C&style=flat-square) ![n8n](https://img.shields.io/static/v1?label=&message=n8n&color=425F7C&style=flat-square) |
-| **Model serving** | ![vLLM](https://img.shields.io/static/v1?label=&message=vLLM&color=755F42&style=flat-square) |
-| **Deployment & infrastructure** | ![Docker](https://img.shields.io/static/v1?label=&message=Docker&color=55616F&style=flat-square) ![Terraform](https://img.shields.io/static/v1?label=&message=Terraform&color=55616F&style=flat-square) ![GitHub CI/CD](https://img.shields.io/static/v1?label=&message=GitHub%20CI%2FCD&color=55616F&style=flat-square) ![Azure](https://img.shields.io/static/v1?label=&message=Azure&color=55616F&style=flat-square) ![Google Cloud](https://img.shields.io/static/v1?label=&message=Google%20Cloud&color=55616F&style=flat-square) |
+![Languages — Python · SQL · TypeScript](https://img.shields.io/static/v1?label=Languages&message=Python%20%C2%B7%20SQL%20%C2%B7%20TypeScript&color=365675&style=flat-square)
+
+![User interfaces — React](https://img.shields.io/static/v1?label=User%20interfaces&message=React&color=376765&style=flat-square)
+
+![Voice interfaces — ElevenLabs](https://img.shields.io/static/v1?label=Voice%20interfaces&message=ElevenLabs&color=69577A&style=flat-square)
+
+![Agents & integrations — LangGraph · RAG · MCP servers · APIs · n8n](https://img.shields.io/static/v1?label=Agents%20%26%20integrations&message=LangGraph%20%C2%B7%20RAG%20%C2%B7%20MCP%20servers%20%C2%B7%20APIs%20%C2%B7%20n8n&color=425F7C&style=flat-square)
+
+![Model serving — vLLM](https://img.shields.io/static/v1?label=Model%20serving&message=vLLM&color=755F42&style=flat-square)
+
+![Deployment & infrastructure — Docker · Terraform · GitHub CI/CD · Azure · Google Cloud](https://img.shields.io/static/v1?label=Deployment%20%26%20infrastructure&message=Docker%20%C2%B7%20Terraform%20%C2%B7%20GitHub%20CI%2FCD%20%C2%B7%20Azure%20%C2%B7%20Google%20Cloud&color=55616F&style=flat-square)
 
 ## Experience highlights
 
