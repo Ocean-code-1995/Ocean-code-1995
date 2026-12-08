@@ -191,9 +191,7 @@ Data engineering coursework with Mage pipeline exercises and a workshop on inges
 *Select a role to see the work and its impact.*
 
 <details>
-<summary><strong>Freelance — Darmstadt, Germany · Remote</strong><br>Forward-Deployed Engineer / AI Consultant · Sep 2026–Present</summary>
-
-Helping companies turn AI ideas and prototypes into production-ready systems. Latest completed client engagement: Zilluminate — AI-powered recruiting application.
+<summary><strong>Zilluminate — AI-powered recruiting application</strong><br>Completed freelance engagement · Forward-Deployed Engineer / AI Consultant · 2026</summary>
 
 - **Customer pain:** Recruiters needed to search and compare thousands of PDF résumés beyond keyword matching, with faster shortlisting and explainable results; the application also needed reliable cloud deployment.
 - **Bespoke solution:** Supported a web-based CV analysis app combining structured and section-level semantic extraction, natural-language search, top-10 matching, and multidimensional drill-down. Deployed cloud infrastructure as code with Terraform, established CI/CD pipelines, and managed LLM access through Microsoft Azure.
@@ -298,9 +296,5 @@ When I'm not wrangling data or deploying agents, you'll find me out on the water
 ---
 
 ## Contact
-
-Have a project in mind or a problem you’re still figuring out? In a free 30-minute call, we’ll talk through what you’re trying to achieve, explore possible solutions, and see whether working together makes sense.
-
-**[Book a free 30-minute project call](https://calendly.com/sebastianwefersnz/introduction-call)**
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/sebastian-wefers-24484320a/)
