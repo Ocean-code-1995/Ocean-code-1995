@@ -89,6 +89,15 @@ Tests how often a model judge disagrees with people, using disagreement among hu
 </details>
 
 <details>
+<summary><strong>vLLM Inference Gateway</strong></summary>
+
+Lets multiple applications share a locally hosted language model through an OpenAI-compatible chat API. Each application gets its own API keys, rate limits, and daily token budget.
+
+[View repository on GitHub](https://github.com/Ocean-code-1995/vllm-inference-gateway)
+
+</details>
+
+<details>
 <summary><strong>MCP Cookbook</strong></summary>
 
 Hands-on labs for the Model Context Protocol. Run a server over stdio or HTTP, try scoped access tokens, and connect an agent to its tools.
