@@ -98,6 +98,15 @@ Lets multiple applications share a locally hosted language model through an Open
 </details>
 
 <details>
+<summary><strong>Pluggable Retrieval Engine Template</strong></summary>
+
+A Python template for building searchable knowledge bases that return ranked passages with source references. Swap embedding models and storage backends, then compare retrieval strategies on English and German benchmarks.
+
+[View repository on GitHub](https://github.com/Ocean-code-1995/pluggable-retrieval-engine-template)
+
+</details>
+
+<details>
 <summary><strong>MCP Cookbook</strong></summary>
 
 Hands-on labs for the Model Context Protocol. Run a server over stdio or HTTP, try scoped access tokens, and connect an agent to its tools.
